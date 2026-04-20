@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6677584885817095169
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4944711554119334690}
+  - component: {fileID: 6108779560351735041}
+  m_Layer: 0
+  m_Name: Path
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4944711554119334690
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6677584885817095169}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.005727291, y: 0, z: -0.38885796}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6108779560351735041
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6677584885817095169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e5ac92bc18f545cc84cd886ece82b4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  editorData:
+    _bezierPath:
+      points:
+      - {x: 18.522152, y: 0, z: 33.46478}
+      - {x: 16.925987, y: 0, z: 33.414074}
+      - {x: -14.907458, y: 0, z: 33.272408}
+      - {x: -19.327267, y: 0, z: 33.22714}
+      - {x: -23.747074, y: 0, z: 33.18187}
+      - {x: -27.108301, y: 0, z: 31.345108}
+      - {x: -29.489765, y: 0, z: 28.983528}
+      - {x: -31.871231, y: 0, z: 26.621948}
+      - {x: -32.528458, y: 0, z: 21.375519}
+      - {x: -32.886772, y: 0, z: 16.397724}
+      - {x: -33.245083, y: 0, z: 11.4199295}
+      - {x: -33.301445, y: 0, z: -22.495552}
+      - {x: -33.221214, y: 0, z: -25.743427}
+      - {x: -33.140984, y: 0, z: -28.991299}
+      - {x: -29.84343, y: 0, z: -31.176037}
+      - {x: -23.504646, y: 0, z: -32.34475}
+      - {x: -17.16586, y: 0, z: -33.51346}
+      - {x: 15.75967, y: 0, z: -33.666203}
+      - {x: 19.126213, y: 0, z: -33.269695}
+      - {x: 22.492756, y: 0, z: -32.873188}
+      - {x: 29.37569, y: 0, z: -29.917334}
+      - {x: 31.177746, y: 0, z: -24.854965}
+      - {x: 32.9798, y: 0, z: -19.792595}
+      - {x: 33.436058, y: 0, z: -4.4479294}
+      - {x: 33.192802, y: 0, z: 7.0381813}
+      - {x: 32.94954, y: 0, z: 18.524292}
+      - {x: 33.011818, y: 0, z: 25.700634}
+      - {x: 30.70874, y: 0, z: 29.014236}
+      - {x: 28.405659, y: 0, z: 32.32784}
+      - {x: 20.118317, y: 0, z: 33.515484}
+      isClosed: 1
+      space: 0
+      controlMode: 1
+      autoControlLength: 0.3
+      boundsUpToDate: 0
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 33.253204, y: 0.6619056, z: 33.466328}
+      perAnchorNormalsAngle:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      globalNormalsAngle: 90
+      flipNormals: 0
+    vertexPathUpToDate: 0
+    vertexPathMaxAngleError: 0.3
+    vertexPathMinVertexSpacing: 0
+    showTransformTool: 1
+    showPathBounds: 0
+    showPerSegmentBounds: 0
+    displayAnchorPoints: 1
+    displayControlPoints: 1
+    bezierHandleScale: 3.23
+    globalDisplaySettingsFoldout: 1
+    keepConstantHandleSize: 0
+    showNormalsInVertexMode: 0
+    showBezierPathInVertexMode: 0
+    showDisplayOptions: 1
+    showPathOptions: 1
+    showVertexPathDisplayOptions: 0
+    showVertexPathOptions: 1
+    showNormals: 1
+    showNormalsHelpInfo: 0
+    tabIndex: 0
+  initialized: 1
